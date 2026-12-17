@@ -1,0 +1,26 @@
+.emi {
+  --bg: #ffffff; --fg: #1c2330; --muted: #5d6778; --line: #d6dbe4;
+  --accent: #1f5eff; --err: #c62828; --panel: #f3f6fd;
+  max-width: 420px; margin: 0 auto; padding: 24px; background: var(--bg);
+  color: var(--fg); border: 1px solid var(--line); border-radius: 14px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  .emi { --bg: #161b26; --fg: #e7ebf3; --muted: #9aa4b6; --line: #2d3547; --accent: #7ea3ff; --err: #ff7b72; --panel: #1d2536; }
+}
+.emi h2 { margin: 0 0 16px; font-size: 1.25rem; }
+.emi-field { margin-bottom: 14px; }
+.emi-field label { display: block; margin-bottom: 6px; font-size: .875rem; color: var(--muted); }
+.emi input, .emi select { width: 100%; box-sizing: border-box; padding: 10px 12px; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+.emi input:focus-visible, .emi select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.emi input[aria-invalid="true"] { border-color: var(--err); }
+.emi-row { display: flex; gap: 8px; }
+.emi-row select { width: auto; }
+.emi-error { margin: 6px 0 0; font-size: .8125rem; color: var(--err); }
+.emi-output { margin-top: 20px; padding: 16px; background: var(--panel); border-radius: 10px; }
+.emi-main span { display: block; font-size: .875rem; color: var(--muted); }
+.emi-main strong { font-size: 1.9rem; color: var(--accent); }
+.emi-output dl { display: flex; gap: 24px; margin: 14px 0 0; }
+.emi-output dt { font-size: .8125rem; color: var(--muted); }
+.emi-output dd { margin: 2px 0 0; font-weight: 600; }
+.emi-placeholder { margin: 0; color: var(--muted); }
